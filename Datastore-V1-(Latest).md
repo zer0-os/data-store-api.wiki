@@ -24,7 +24,7 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET Subdomains by Id
-Retrieves a single domain object for a given domain Id
+Retrieves a list of subdomains for a given domain Id. Subdomains are domains who have a parent domain. The top level domain is contained in the parent field of the response.
 
 **Supports:**
 * Sorting
