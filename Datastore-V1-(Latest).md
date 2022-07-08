@@ -10,6 +10,8 @@
 
 ## GET
 ### GET Domain by Id
+**/v1/domains/get/{DomainId}**
+
 Retrieves a single domain object for a given domain Id
 
 **Supports:**
@@ -24,6 +26,8 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET Subdomains by Id
+**/v1/domains/subdomains/{DomainId}**
+
 Retrieves a list of subdomains for a given domain Id. Subdomains are domains who have a parent domain. The top level domain is contained in the parent field of the response.
 
 **Supports:**
@@ -39,6 +43,7 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET Search Domains by Owner
+**/v1/domains/search/owner/{OwnerAddress}**
 
 Retrieves a list of domains based on a given owner address. Partial and case insensitive searching is not supported, each owner address must be a full length address with results being case sensitive.
 
@@ -55,6 +60,7 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET Search Domains by Name
+**/v1/domains/search/name/{SearchTerm}**
 
 Retrieves a list of domains based on the domain name. Partial searching **is** supported, however results are case sensitive.
 
@@ -71,6 +77,7 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET List Domains
+**/v1/domains/list**
 
 Retrieves a list of domains. Default ordering is by label, but can be changed in the sorting options.
 
@@ -87,6 +94,8 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET Health Check
+**/health**
+
 Retrieves the general health status of the application. Only possible result is "Status: Healthy".
 
 **Supports:**
