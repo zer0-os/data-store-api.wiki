@@ -21,6 +21,8 @@ Retrieves a single domain object for a given domain Id
 curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api.net/v1/domains/get/0x196c0a1e30004b9998c97b363e44f1f4e97497e59d52ad151208e9393d70bb3b' \
 --data-raw ''
 ```
+***
+
 ### GET Subdomains by Id
 Retrieves a single domain object for a given domain Id
 
