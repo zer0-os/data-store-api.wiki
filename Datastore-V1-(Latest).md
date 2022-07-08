@@ -39,6 +39,19 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET Search Domains by Owner
+
+Retrieves a list of domains based on a given owner address. Partial and case insensitive searching is not supported, each owner address must be a full length address with casing matching the owner's address.
+
+**Supports:**
+* Sorting
+* Projection
+* Pagination
+
+**Postman Import:**
+```
+curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api.net/v1/domains/search/owner/0xbC401630C1523a27C725ad6582CEF2b28aD44525?sortDirection=desc,asc&sort=owner,label&fields=owner,label,registrar' \
+--data-raw ''
+```
 ***
 
 ### GET Search Domains by Name
