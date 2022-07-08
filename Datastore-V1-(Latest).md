@@ -87,3 +87,12 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET Health Check
+Retrieves the general health status of the application. Only possible result is "Status: Healthy".
+
+**Supports:**
+* None
+
+**Postman Import:**
+```
+curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api.net/health'
+```
