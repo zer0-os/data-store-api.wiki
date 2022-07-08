@@ -2,7 +2,7 @@
 
 ## Sorting
 Sorting allows for the ability to sort the results based on a given field, as well as determine the direction that these fields will be sorted. Multiple sort values are supported and sorting may be used on any field in the model.
-
+Sorting can be controlled with the following query string parameters:
 * **sort** - Comma separated values - This field controls which fields are used to sort the response, and in which order. If not included, the default option is "label". Values in this field are case insensitive.
 
 * **sortDirection** - Comma separated values - This field controls which direction the fields are sorted by. A list of values is accepted, which corresponds to the list of sort values added. If no value is included, all parameters are given a value of "desc". 
