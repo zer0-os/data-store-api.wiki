@@ -6,8 +6,8 @@
 Projection allows for the ability to control which fields are included or excluded in the object of the response
 
 Projection can be controlled with the following query string parameters:
-* **projection** - Boolean - This field controls whether to include or exclude fields from the response model. If projection is set to false, then projection will exclude fields defined in the **fields** parameter. If projection is set to true, then projection will only include **fields** set in the fields parameter. Accepts true/false, case insensitive.
-* **fields** - Accepts a comma separated list of fields. The interpretation of this field changes based on the projection query string parameter. If not included, the default option is "domainid,owner,name"
+* **projection** - Boolean - This field controls whether to include or exclude fields from the response model. If projection is set to false, then projection will exclude fields defined in the **fields** parameter. If projection is set to true, then projection will only include **fields** set in the fields parameter. Accepts true/false, case insensitive. The default option is "true"
+* **fields** - Accepts a comma separated list of fields. The interpretation of this field changes based on the projection query string parameter. If not included, the default option is "domainid,owner,name". Values in this field are case insensitive.
 
 Example of projection in use:
 
