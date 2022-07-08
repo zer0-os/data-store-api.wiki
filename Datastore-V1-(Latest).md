@@ -71,6 +71,19 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET List Domains
+
+Retrieves a list of domains. Default ordering is by label, but can be changed in the sorting options.
+
+**Supports:**
+* Sorting
+* Projection
+* Pagination
+
+**Postman Import:**
+```
+curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api.net/v1/domains/list?limit=100' \
+--data-raw ''
+```
 ***
 
 ### GET Health Check
