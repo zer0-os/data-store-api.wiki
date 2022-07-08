@@ -1,13 +1,21 @@
 # General Concepts
 
 ## Sorting
+Sorting allows for the ability to sort the results based on a given field, as well as determine the direction that these fields will be sorted. Multiple sort values are supported and sorting may be used on any field in the model.
+
+* **sort** - Comma separated values - This field controls which fields are used to sort the response, and in which order. If not included, the default option is "label". Values in this field are case insensitive.
+
+* **sortDirection** - Comma separated values - This field controls which direction the fields are sorted by. A list of values is accepted, which corresponds to the list of sort values added. If no value is included, all parameters are given a value of "desc". 
+
+Example of sorting in use:
+**?sort=name,royaltyamount,owner&sortDirection=asc,desc,asc** - This selection will sort by name first in ascending order, royaltyAmount next in descending order and finally by owner in ascending order.
 
 ## Projection
 Projection allows for the ability to control which fields are included or excluded in the object of the response
 
 Projection can be controlled with the following query string parameters:
 * **projection** - Boolean - This field controls whether to include or exclude fields from the response model. If projection is set to false, then projection will exclude fields defined in the **fields** parameter. If projection is set to true, then projection will only include **fields** set in the fields parameter. Accepts true/false, case insensitive. The default option is "true"
-* **fields** - Accepts a comma separated list of fields. The interpretation of this field changes based on the projection query string parameter. If not included, the default option is "domainid,owner,name". Values in this field are case insensitive.
+* **fields** - Comma separated values -Accepts a comma separated list of fields. The interpretation of this field changes based on the projection query string parameter. If not included, the default option is "domainid,owner,name". Values in this field are case insensitive.
 
 Example of projection in use:
 
