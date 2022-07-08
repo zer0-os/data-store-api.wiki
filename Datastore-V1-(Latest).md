@@ -8,6 +8,7 @@ Sorting allows for the ability to sort the results based on a given field, as we
 * **sortDirection** - Comma separated values - This field controls which direction the fields are sorted by. A list of values is accepted, which corresponds to the list of sort values added. If no value is included, all parameters are given a value of "desc". 
 
 Example of sorting in use:
+
 **?sort=name,royaltyamount,owner&sortDirection=asc,desc,asc** - This selection will sort by name first in ascending order, royaltyAmount next in descending order and finally by owner in ascending order.
 
 ## Projection
