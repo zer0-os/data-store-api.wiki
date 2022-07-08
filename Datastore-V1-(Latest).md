@@ -10,6 +10,10 @@
 
 ## GET
 ### GET Domain by Id
+```
+curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api.net/v1/domains/get/0x196c0a1e30004b9998c97b363e44f1f4e97497e59d52ad151208e9393d70bb3b?sortDirection=asc, desc,asc&fields=owner,domainid,name,children,royaltyamount,transfers,parent,labelhash,registrar,isvalid&projection=truE&sort=owner,label,domainID,name,children&projection' \
+--data-raw ''
+```
 ### GET Subdomains by Id
 ### GET Search Domains by Owner
 ### GET Search Domains by Name
