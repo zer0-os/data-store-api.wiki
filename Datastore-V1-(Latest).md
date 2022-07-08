@@ -55,6 +55,19 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 ***
 
 ### GET Search Domains by Name
+
+Retrieves a list of domains based on the domain name. Partial searching **is** supported, however results are case sensitive.
+
+**Supports:**
+* Sorting
+* Projection
+* Pagination
+
+**Postman Import:**
+```
+curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api.net/v1/domains/search/name/wheels' \
+--data-raw ''
+```
 ***
 
 ### GET List Domains
