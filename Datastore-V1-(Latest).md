@@ -22,6 +22,18 @@ curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api
 --data-raw ''
 ```
 ### GET Subdomains by Id
+Retrieves a single domain object for a given domain Id
+
+**Supports:**
+* Sorting
+* Projection
+* Pagination
+
+**Postman Import:**
+```
+curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api.net/v1/domains/subdomains/0x196c0a1e30004b9998c97b363e44f1f4e97497e59d52ad151208e9393d70bb3b' \
+--data-raw ''
+```
 ***
 
 ### GET Search Domains by Owner
