@@ -11,6 +11,7 @@
 ## GET
 ### GET Domain by Id
 Retrieves a single domain object for a given domain Id
+
 **Supports:**
 * Sorting
 * Projection
