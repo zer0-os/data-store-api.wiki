@@ -3,8 +3,20 @@
 ## Sorting
 
 ## Projection
+Projection allows for the ability to control which fields are included or excluded in the object of the response
+
+Projection can be controlled with the following query string parameters:
+* **projection** - Boolean - This field controls whether to include or exclude fields from the response model. If projection is set to false, then projection will exclude fields defined in the **fields** parameter. If projection is set to true, then projection will only include **fields** set in the fields parameter. Accepts true/false, case insensitive.
+* **fields** - Accepts a comma separated list of fields. The interpretation of this field changes based on the projection query string parameter. If not included, the default option is "domainid,owner,name"
+
+Example of projection in use:
+
+**?projection=true&fields=name,parent** - This selection will only return the fields name and parent in the response model.
 
 ## Pagination
+Pagination can be modified or set using the following query string parameters:
+* **limit** - Limits the number of objects returned to the value in this field
+* **skip** - Offsets your results returned by a number of results equal to the value in this field
 
 # APIs
 
