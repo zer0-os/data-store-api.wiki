@@ -12,7 +12,6 @@ Example of sorting in use:
 
 **?sort=name,royaltyamount,owner&sortDirection=asc,desc,asc** - This selection will sort by name first in ascending order, royaltyAmount next in descending order and finally by owner in ascending order.
 
-#Examples
 ## Projection
 Projection allows for the ability to control which fields are included or excluded in the object of the response
 
@@ -128,3 +127,5 @@ Retrieves the general health status of the application. Only possible result is 
 ```
 curl --location --request GET 'https://apim-data-store-api-rinkeby-dev.azure-api.net/health'
 ```
+
+# Examples
