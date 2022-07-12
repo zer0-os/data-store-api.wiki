@@ -12,9 +12,9 @@ The data store API V0 methods are POST requests that expect a request body, they
             "fieldN": -1
         },
         "projection": {
-            "field1": -1,     // A field on the domain model to enforce projection, zero to many
+            "field1": 1,     // A field on the domain model to enforce projection, zero to many
             ...
-            "fieldN": -1
+            "fieldN": 1
         }
     },
     "skip": 0,                // Numeric value of results to skip
