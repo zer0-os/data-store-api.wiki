@@ -1,6 +1,27 @@
 ### Datastore API V0 (Initial Release)
 # General Concepts
 
+## Payload Definition
+The data store API V0 methods are POST requests that expect a request body, they all use the following body:
+```
+{
+    "options": {
+        "sort": {
+            "field1": -1,      // A field on the domain model to sort on, zero to many
+            ...
+            "fieldN": -1
+        },
+        "projection": {
+            "field1": -1,     // A field on the domain model to enforce projection, zero to many
+            ...
+            "fieldN": -1
+        }
+    },
+    "skip": 0,                // Numeric value of results to skip
+    "limit": 1000             // Maximum number of entries to return
+}
+```
+
 ## Sorting
 Sorting allows for the ability to sort the results based on a given field, as well as determine the direction that these fields will be sorted. Multiple sort values are supported and sorting may be used on any field in the model.
 
