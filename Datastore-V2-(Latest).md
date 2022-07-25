@@ -1,4 +1,4 @@
-#Major Changes
+# Major Changes
 Projection has been deprecated, and enhanced pagination support has been included.
 
 # General Concepts
@@ -15,21 +15,20 @@ Example of sorting in use:
 
 **?sort=name,royaltyamount,owner&sortDirection=asc,desc,asc** - This selection will sort by name first in ascending order, royaltyAmount next in descending order and finally by owner in ascending order.
 
-## Projection
-Projection allows for the ability to control which fields are included or excluded in the object of the response
-
-Projection can be controlled with the following query string parameters:
-* **projection** - Boolean - This field controls whether to include or exclude fields from the response model. If projection is set to false, then projection will exclude fields defined in the **fields** parameter. If projection is set to true, then projection will only include **fields** set in the fields parameter. Accepts true/false, case insensitive. The default option is "true"
-* **fields** - Comma separated values -Accepts a comma separated list of fields. The interpretation of this field changes based on the projection query string parameter. If not included, the default option is "domainid,owner,name". Values in this field are case insensitive.
-
-Example of projection in use:
-
-**?projection=true&fields=name,parent** - This selection will only return the fields name and parent in the response model.
-
 ## Pagination
 Pagination can be modified or set using the following query string parameters:
 * **limit** - Limits the number of objects returned to the value in this field
 * **skip** - Offsets your results returned by a number of results equal to the value in this field
+
+## Pagination Response
+Included in the response, is a new Pagination details object, it looks like this:
+
+`    "links": {
+      "next": "v1/domains/list?limit=1&skip=3",
+      "previous": "v1/domains/list?limit=1&skip=1"
+    }`
+* **next**: The formatted url of the next page, including all query parameter information that has been previously included
+* **previous**: The formatted url of the previous page, including all query parameter information that has been previously included
 
 # APIs
 
