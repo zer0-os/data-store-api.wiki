@@ -1,3 +1,6 @@
+#Major Changes
+Projection has been deprecated, and enhanced pagination support has been included.
+
 # General Concepts
 
 ## Sorting
